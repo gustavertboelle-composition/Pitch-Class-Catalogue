@@ -3,9 +3,9 @@ from dotenv import load_dotenv
 from neo4j import GraphDatabase
 from neo4j.exceptions import Neo4jError
 
-uri = "neo4j://127.0.0.1:7687"
 load_dotenv()
-auth = (os.environ["NEO4J_USER"], os.environ["NEO4J_PASSWORD"])
+uri = os.getenv("NEO4J_URI", "neo4j://127.0.0.1:7687")
+auth = (os.environ["NEO4J_USERNAME"], os.environ["NEO4J_PASSWORD"])
 
 pitches = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
 

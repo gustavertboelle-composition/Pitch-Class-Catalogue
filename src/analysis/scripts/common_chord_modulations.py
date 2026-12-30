@@ -7,9 +7,9 @@ from pathlib import Path
 import argparse
 from tabulate import tabulate
 
-uri = "neo4j://127.0.0.1:7687"
 load_dotenv()
-auth = (os.environ["NEO4J_USER"], os.environ["NEO4J_PASSWORD"])
+uri = os.getenv("NEO4J_URI", "neo4j://127.0.0.1:7687")
+auth = (os.environ["NEO4J_USERNAME"], os.environ["NEO4J_PASSWORD"])
 
 def find_common_chord_modulations(mode: str, steps: int, root: int, chords: list[str], new_modes: list[str]):
 

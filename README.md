@@ -24,7 +24,9 @@ python -m pip install -r requirements.txt
 Copy-Item .env.example .env
 ```
 
-Set your Neo4j username and password in the local `.env` file. Start Neo4j, then run these scripts once against the empty database.
+Set `NEO4J_USERNAME` (formerly `NEO4J_USER`) and `NEO4J_PASSWORD` in the ignored `.env` file. `NEO4J_URI` defaults to `neo4j://127.0.0.1:7687`. Shell variables take precedence.
+
+For an existing database, skip initialization and go directly to Analysis. For a new empty database, start Neo4j and run these scripts once.
 
 ```powershell
 python src/graph/scripts/initialize-database.py
