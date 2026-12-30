@@ -1,0 +1,27 @@
+{
+    "progressions": [
+        {
+            "name": "iv-I",
+            "input": [0, 5, 8],
+            "output": [0, 4, 7]
+        },
+        {
+            "name": "V-I",
+            "input": [0, 4, 7, 10],
+            "output": [0, 5, 9]  
+        },
+        {
+            "name": "V-i",
+            "input": [0, 4, 7, 10],
+            "output": [0, 5, 8]  
+        },
+        {
+            "name": "",
+            "input": [0, 4, 7, 10],
+            "output": [0, 5, 8]  
+        }
+    ],
+    "transformations": [
+
+    ]
+}

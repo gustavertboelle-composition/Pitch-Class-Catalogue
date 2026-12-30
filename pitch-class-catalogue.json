@@ -1,0 +1,378 @@
+{
+    "modes": [
+        {
+            "name": "Wozzeck",
+            "pitches": [0, 2, 4, 6, 7, 8, 11],
+            "inversions": {
+                "0": "Lydian-b6",
+                "4": "Minor-b4",
+                "7": "Major-b2"
+            }
+        },
+        {
+            "name": "Lydian-b6-#2",
+            "pitches": [0, 3, 4, 6, 7, 8, 11],
+            "inversions": {
+                "0": "Lydian-b6-#2",
+                "4": "Minor-b4-#7",
+                "11": "Major-b6-n6"
+            }
+        },
+        {
+            "name": "Lydian-b6-b7",
+            "pitches": [0, 2, 4, 6, 7, 8, 10],
+            "inversions": {
+                "0": "Lydian-b6-b7"
+            }
+        },
+        {
+            "name": "Lydian-b6-b7-#2",
+            "pitches": [0, 3, 4, 6, 7, 8, 10],
+            "inversions": {
+                "0": "Lydian-b6-b7-#2"
+            }
+        },
+        {
+            "name": "Messiaen-Mode-3",
+            "pitches": [0, 2, 3, 4, 6, 7, 8, 10, 11],
+            "inversions": {
+                "0": "Messiaen-Mode-3"
+            }
+        },
+        {
+            "name": "Messiaen-Mode-2",
+            "pitches": [0, 2, 3, 5, 6, 8, 9, 11],
+            "inversions": {
+                "0": "Messiaen-Mode-2"
+            }
+        },
+        {
+            "name": "Scriabin-Mode",
+            "pitches": [0, 2, 3, 5, 7, 9, 11],
+            "inversions": {
+                "0": "Melodic-Minor",
+                "2": "Dorian-b2",
+                "3": "Lydian-Augmented",
+                "5": "Lydian-Dominant",
+                "7": "Mixolydian-b6",
+                "9": "Locrian-n2",
+                "11": "Altered"
+            }
+        },
+        {
+            "name": "Diatonic",
+            "pitches": [0, 2, 4, 5, 7, 9, 11],
+            "inversions": {
+                "0": "Ionian",
+                "2": "Dorian",
+                "4": "Phrygian",
+                "5": "Lydian",
+                "7": "Mixolydian",
+                "9": "Aeolian"
+            }
+        },
+        {
+            "name": "Wozzeck-Minor",
+            "pitches": [0, 2, 3, 6, 8, 10, 11],
+            "inversions": {
+                "0": "Wozzeck-Minor",
+                "10": "Minor-b4-#4"
+            }
+        },
+        {
+            "name": "Abrahamsen-Mode",
+            "pitches": [0, 2, 3, 4, 7, 8, 9],
+            "inversions": {
+                "0": "Abrahamsen-Mode"
+            }
+        },
+        {
+            "name": "Pentatonic",
+            "pitches": [0, 2, 4, 7, 9],
+            "inversions": {
+                "0": "Major-Pentatonic",
+                "9": "Minor-Pentatonic"
+            }
+        }
+    ],
+    "chords": [
+        {
+            "name": "Major",
+            "pitches": [0, 4, 7],
+            "inversions": {
+                "0": "Major"
+            }
+        },
+        {
+            "name": "Minor",
+            "pitches": [0, 3, 7],
+            "inversions": {
+                "0": "Minor"
+            }
+        },
+        {
+            "name": "Aug",
+            "pitches": [0, 4, 8],
+            "inversions": {
+                "0": "Aug"
+            }
+        },
+        {
+            "name": "Dim",
+            "pitches": [0, 3, 6],
+            "inversions": {
+                "0": "Dim"
+            }
+        },
+        {
+            "name": "Sus4",
+            "pitches": [0, 5, 7],
+            "inversions": {
+                "0": "Sus4",
+                "5": "Sus2"
+            }
+        },
+        {
+            "name": "Sus2-4",
+            "pitches": [0, 2, 5, 7],
+            "inversions": {
+                "0": "Sus2-4",
+                "7": "7sus4"
+            }
+        },
+        {
+            "name": "7sus2",
+            "pitches": [0, 2, 7, 10],
+            "inversions": {
+                "0": "7sus2"
+            }
+        },
+        {
+            "name": "Maj7sus4",
+            "pitches": [0, 5, 7, 11],
+            "inversions": {
+                "0": "Maj7sus4"
+            }
+        },
+        {
+            "name": "Maj7sus2",
+            "pitches": [0, 2, 7, 11],
+            "inversions": {
+                "0": "Maj7sus2"
+            }
+        },
+        {
+            "name": "Maj7sus2-4",
+            "pitches": [0, 2, 5, 7, 11],
+            "inversions": {
+                "0": "Maj7sus2-4"
+            }
+        },
+        {
+            "name": "Maj7",
+            "pitches": [0, 4, 7, 11],
+            "inversions": {
+                "0": "Maj7"
+            }
+        },
+        {
+            "name": "Min7",
+            "pitches": [0, 3, 7, 10],
+            "inversions": {
+                "0": "Min7",
+                "3": "Maj6"
+            }
+        },
+        {
+            "name": "HalfDim7",
+            "pitches": [0, 3, 6, 10],
+            "inversions": {
+                "0": "HalfDim7",
+                "3": "Min6"
+            }
+        },
+        {
+            "name": "MinMaj7",
+            "pitches": [0, 3, 7, 11],
+            "inversions": {
+                "0": "MinMaj7"
+            }
+        },
+        {
+            "name": "Dominant7",
+            "pitches": [0, 4, 7, 10],
+            "inversions": {
+                "0": "Dominant7"
+            }
+        },
+        {
+            "name": "Aug7",
+            "pitches": [0, 4, 8, 11],
+            "inversions": {
+                "0": "Aug7"
+            }
+        },
+        {
+            "name": "Maj9",
+            "pitches": [0, 2, 4, 7, 11],
+            "inversions": {
+                "0": "Maj9"
+            }
+        },
+        {
+            "name": "Min9",
+            "pitches": [0, 2, 3, 7, 10],
+            "inversions": {
+                "0": "Min9"
+            }
+        },
+        {
+            "name": "HalfDim9",
+            "pitches": [0, 2, 3, 6, 10],
+            "inversions": {
+                "0": "HalfDim9"
+            }
+        },
+        {
+            "name": "MinMaj9",
+            "pitches": [0, 2, 3, 7, 11],
+            "inversions": {
+                "0": "MinMaj9"
+            }
+        },
+        {
+            "name": "Dominant9",
+            "pitches": [0, 2, 4, 7, 10],
+            "inversions": {
+                "0": "Dominant9"
+            }
+        },
+        {
+            "name": "Aug9",
+            "pitches": [0, 2, 4, 8, 11],
+            "inversions": {
+                "0": "Aug9"
+            }
+        },
+        {
+            "name": "Dominant7b9",
+            "pitches": [0, 1, 4, 7, 10],
+            "inversions": {
+                "0": "Dominant7b9"
+            }
+        },
+        {
+            "name": "Dominant7#9",
+            "pitches": [0, 3, 4, 7, 10],
+            "inversions": {
+                "0": "Dominant7#9"
+            }
+        },
+        {
+            "name": "Dominant7#5b9",
+            "pitches": [0, 1, 4, 8, 10],
+            "inversions": {
+                "0": "Dominant7#5b9"
+            }
+        },
+        {
+            "name": "Dominant7#5#9",
+            "pitches": [0, 3, 4, 8, 10],
+            "inversions": {
+                "0": "Dominant7#5#9"
+            }
+        },
+        {
+            "name": "HalfDim7b9",
+            "pitches": [0, 1, 3, 6, 10],
+            "inversions": {
+                "0": "HalfDim7b9"
+            }
+        },
+        {
+            "name": "Min7b9",
+            "pitches": [0, 1, 3, 7, 10],
+            "inversions": {
+                "0": "Min7b9"
+            }
+        },
+        {
+            "name": "Aug#9",
+            "pitches": [0, 3, 4, 8, 11],
+            "inversions": {
+                "0": "Aug#9"
+            }
+        },
+        {
+            "name": "Maj69",
+            "pitches": [0, 2, 4, 7, 9],
+            "inversions": {
+                "0": "Maj69",
+                "2": "7sus2-4"
+            }
+        },
+        {
+            "name": "Min69",
+            "pitches": [0, 2, 3, 7, 9],
+            "inversions": {
+                "0": "Min69"
+            }
+        },
+        {
+            "name": "Maj9#11",
+            "pitches": [0, 2, 4, 6, 7, 11],
+            "inversions": {
+                "0": "Maj9#11"
+            }
+        },
+        {
+            "name": "Dominant9#11",
+            "pitches": [0, 2, 4, 6, 7, 10],
+            "inversions": {
+                "0": "Dominant9#11"
+            }
+        },
+        {
+            "name": "Aug9#11",
+            "pitches": [0, 2, 4, 6, 8, 11],
+            "inversions": {
+                "0": "Aug9#11"
+            }
+        },
+        {
+            "name": "Mystic",
+            "pitches": [0, 2, 4, 6, 9, 10],
+            "inversions": {
+                "0": "Mystic"
+            }
+        },
+        {
+            "name": "Wozzeck",
+            "pitches": [0, 3, 4, 6, 8, 10, 11],
+            "inversions": {
+                "0": "Wozzeck"
+            }
+        },
+        {
+            "name": "Lydian-b6-#2",
+            "pitches": [0, 3, 4, 6, 7, 8, 11],
+            "inversions": {
+                "0": "Lydian-b6-#2"
+            }
+        },
+        {
+            "name": "Lydian-b6-b7",
+            "pitches": [0, 2, 4, 6, 7, 8, 10],
+            "inversions": {
+                "0": "Lydian-b6-b7"
+            }
+        },
+        {
+            "name": "Lydian-b6-b7-#2",
+            "pitches": [0, 3, 4, 6, 7, 8, 10],
+            "inversions": {
+                "0": "Lydian-b6-b7-#2"
+            }
+        }
+    ]
+}
