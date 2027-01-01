@@ -104,10 +104,59 @@
             }
         },
         {
+            "name": "Major#2",
+            "pitches": [0, 3, 4, 7],
+            "inversions": {
+                "0": "Major#2"
+            }
+        },
+        {
+            "name": "Major#4",
+            "pitches": [0, 4, 6, 7],
+            "inversions": {
+                "0": "Major#4"
+            }
+        },
+        {
+            "name": "Majorb2",
+            "pitches": [0, 1, 4, 7],
+            "inversions": {
+                "0": "Majorb2"
+            }
+        },
+        {
+            "name": "Major2",
+            "pitches": [0, 2, 4, 7],
+            "inversions": {
+                "0": "Major2"
+            }
+        },
+        {
             "name": "Minor",
             "pitches": [0, 3, 7],
             "inversions": {
                 "0": "Minor"
+            }
+        },
+        {
+            "name": "Minor#4",
+            "pitches": [0, 3, 6, 7],
+            "inversions": {
+                "0": "Minor#4"
+            }
+        },
+        {
+            "name": "Minorb2",
+            "pitches": [0, 1, 3, 7],
+            "inversions": {
+                "0": "Minorb2"
+            }
+        },
+        {
+            "name": "Minor2",
+            "pitches": [0, 2, 3, 7],
+            "inversions": {
+                "0": "Minor2"
             }
         },
         {
@@ -125,11 +174,60 @@
             }
         },
         {
+            "name": "Dimb2",
+            "pitches": [0, 1, 3, 6],
+            "inversions": {
+                "0": "Dimb2"
+            }
+        },
+        {
+            "name": "Dim2",
+            "pitches": [0, 2, 3, 6],
+            "inversions": {
+                "0": "Dim2"
+            }
+        },
+        {
+            "name": "Dimb4",
+            "pitches": [0, 3, 4, 6],
+            "inversions": {
+                "0": "Dimb4"
+            }
+        },
+        {
+            "name": "Dim4",
+            "pitches": [0, 3, 5, 6],
+            "inversions": {
+                "0": "Dim4"
+            }
+        },
+        {
+            "name": "Dim6",
+            "pitches": [0, 3, 6, 9],
+            "inversions": {
+                "0": "Dim6"
+            }
+        },
+        {
             "name": "Sus4",
             "pitches": [0, 5, 7],
             "inversions": {
                 "0": "Sus4",
                 "5": "Sus2"
+            }
+        },
+        {
+            "name": "Sus#4",
+            "pitches": [0, 6, 7],
+            "inversions": {
+                "0": "Sus#4"
+            }
+        },
+        {
+            "name": "Susb2",
+            "pitches": [0, 1, 7],
+            "inversions": {
+                "0": "Susb2"
             }
         },
         {
@@ -141,10 +239,25 @@
             }
         },
         {
+            "name": "7no3",
+            "pitches": [0, 7, 10],
+            "inversions": {
+                "0": "7no3"
+            }
+        },
+        {
+            "name": "Maj7no3",
+            "pitches": [0, 7, 11],
+            "inversions": {
+                "0": "Maj7no3"
+            }
+        },
+        {
             "name": "7sus2",
             "pitches": [0, 2, 7, 10],
             "inversions": {
-                "0": "7sus2"
+                "0": "7sus2",
+                "7": "Minor4"
             }
         },
         {
@@ -158,7 +271,8 @@
             "name": "Maj7sus2",
             "pitches": [0, 2, 7, 11],
             "inversions": {
-                "0": "Maj7sus2"
+                "0": "Maj7sus2",
+                "7": "Major4"
             }
         },
         {
@@ -172,7 +286,8 @@
             "name": "Maj7",
             "pitches": [0, 4, 7, 11],
             "inversions": {
-                "0": "Maj7"
+                "0": "Maj7",
+                "4": "Minorb6"
             }
         },
         {
@@ -195,21 +310,36 @@
             "name": "MinMaj7",
             "pitches": [0, 3, 7, 11],
             "inversions": {
-                "0": "MinMaj7"
+                "0": "MinMaj7",
+                "3": "Aug6",
+                "7": "Aug4",
+                "11": "Augb2"
             }
         },
         {
             "name": "Dominant7",
             "pitches": [0, 4, 7, 10],
             "inversions": {
-                "0": "Dominant7"
+                "0": "Dominant7",
+                "4": "Dimb6"
+            }
+        },
+        {
+            "name": "Dominant7#5",
+            "pitches": [0, 4, 8, 10],
+            "inversions": {
+                "0": "Dominant7#5",
+                "4": "Aug#4",
+                "8": "Aug2"
             }
         },
         {
             "name": "Aug7",
             "pitches": [0, 4, 8, 11],
             "inversions": {
-                "0": "Aug7"
+                "0": "Aug7",
+                "4": "Majorb6",
+                "8": "Aug#2"
             }
         },
         {
@@ -230,7 +360,8 @@
             "name": "HalfDim9",
             "pitches": [0, 2, 3, 6, 10],
             "inversions": {
-                "0": "HalfDim9"
+                "0": "HalfDim9",
+                "2": "Dominant7#5b9"
             }
         },
         {
@@ -266,13 +397,6 @@
             "pitches": [0, 3, 4, 7, 10],
             "inversions": {
                 "0": "Dominant7#9"
-            }
-        },
-        {
-            "name": "Dominant7#5b9",
-            "pitches": [0, 1, 4, 8, 10],
-            "inversions": {
-                "0": "Dominant7#5b9"
             }
         },
         {
@@ -336,14 +460,8 @@
             "name": "Aug9#11",
             "pitches": [0, 2, 4, 6, 8, 11],
             "inversions": {
-                "0": "Aug9#11"
-            }
-        },
-        {
-            "name": "Mystic",
-            "pitches": [0, 2, 4, 6, 9, 10],
-            "inversions": {
-                "0": "Mystic"
+                "0": "Aug9#11",
+                "2": "Mystic"
             }
         },
         {
