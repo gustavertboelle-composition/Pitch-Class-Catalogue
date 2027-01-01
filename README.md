@@ -13,6 +13,8 @@ Explore modes, chords and their transpositions in a Neo4j graph. The analysis sc
 
 ## Setup
 
+Using an existing Windows database from Android? Follow the [tablet connection guide](TABLET.md) and skip local initialization.
+
 Use Python 3.10+ and a dedicated local Neo4j database at `neo4j://127.0.0.1:7687`. The initialization script uses property type and existence constraints that require Neo4j Enterprise Edition.
 
 From the repository root in PowerShell, run
